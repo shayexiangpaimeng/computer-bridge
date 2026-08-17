@@ -1,0 +1,28 @@
+.computer_bridge_settings code {
+  background: rgba(127, 127, 127, 0.2);
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+.computer_bridge_settings fieldset {
+  border: 1px solid var(--SmartThemeBorderColor, rgba(127,127,127,0.35));
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin: 8px 0;
+}
+.computer_bridge_settings fieldset > legend {
+  padding: 0 6px;
+  font-weight: 600;
+}
+.computer_bridge_settings label { display: block; margin: 6px 0 2px; }
+.computer_bridge_settings input[type=text],
+.computer_bridge_settings input[type=password],
+.computer_bridge_settings input[type=number] { width: 220px; }
+.cb-autocontinue-locked #send_textarea,
+.cb-autocontinue-locked #send_but {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+.mes.toolCall {
+    display: none !important;
+}

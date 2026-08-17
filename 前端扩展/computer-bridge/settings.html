@@ -1,0 +1,45 @@
+<div class="computer_bridge_settings">
+  <div class="inline-drawer">
+    <div class="inline-drawer-toggle inline-drawer-header">
+      <b>Computer Bridge</b>
+      <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+    </div>
+    <div class="inline-drawer-content">
+      <small>本地工具桥：联网 / 文件 / 命令 / Codex</small>
+      <div class="flex-container">
+        <label class="flex1">Bridge URL
+          <input id="cb_url" type="text" autocomplete="off" spellcheck="false" placeholder="http://127.0.0.1:5110" />
+        </label>
+        <label class="flex1">Token
+          <input id="cb_token" type="password" autocomplete="off" spellcheck="false" placeholder="在桥控制台生成" />
+        </label>
+      </div>
+      <fieldset><legend>🔧 工具调用策略</legend>
+        <label class="checkbox_label">
+          <input id="cb_native" type="checkbox" />
+          酒馆原生工具调用（自动隐藏 Tool Call）
+        </label>
+        <label class="checkbox_label">
+          <input id="cb_auto" type="checkbox" />
+          默认放行（桥配置已全部放行）
+          <small style="display:block;color:var(--SmartThemeBodyColor,#888);margin:0 0 4px 22px">需与桥端 allowlist / denylist 对齐，避免越权执行本地命令</small>
+        </label>
+        <label class="checkbox_label">
+          <input id="cb_continue" type="checkbox" />
+          工具调用后自动续写回复
+        </label>
+      </fieldset>
+      <fieldset><legend>⏱️ 续写与超时参数</legend>
+        <label for="cb_steps">续写最大步数</label>
+        <input id="cb_steps" type="number" min="1" max="8" placeholder="建议 3~5">
+        <label for="cb_timeout_cont">续写单步超时（毫秒）</label>
+        <input id="cb_timeout_cont" type="number" min="60000" step="10000" placeholder="300000">
+        <label for="cb_timeout_stall">生成无进展超时（毫秒）</label>
+        <input id="cb_timeout_stall" type="number" min="120000" step="30000" placeholder="300000">
+        <label for="cb_timeout">桥调用超时（毫秒）</label>
+        <input id="cb_timeout" type="number" min="30000" step="10000" placeholder="120000">
+      </fieldset>
+      <small>原生工具优先；兼容回退：<code>[[tool:web_search]]{"query":"..."}</code></small>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,73 @@
+{
+  "token": "",
+  "host": "127.0.0.1",
+  "port": 8765,
+  "read_roots": [
+    "C:\\Users\\<YourName>\\Documents",
+    "C:\\Users\\<YourName>\\Desktop",
+    "C:\\Users\\<YourName>\\Downloads",
+    "C:\\Users\\<YourName>\\Pictures",
+    "C:\\SillyTavern",
+    "D:\\",
+    "E:\\"
+  ],
+  "write_roots": [
+    "C:\\Users\\<YourName>\\Documents",
+    "C:\\Users\\<YourName>\\Desktop",
+    "C:\\Users\\<YourName>\\Downloads",
+    "C:\\SillyTavern\\data"
+  ],
+  "command_allowlist": [
+    "dir",
+    "where",
+    "tasklist",
+    "echo",
+    "whoami",
+    "ipconfig",
+    "ping",
+    "start",
+    "systeminfo",
+    "netstat",
+    "ver",
+    "chcp",
+    "findstr",
+    "curl",
+    "reg query",
+    "powershell -noprofile -command get-childitem",
+    "powershell -noprofile -command \"get-childitem",
+    "powershell -noprofile -command get-process",
+    "powershell -noprofile -command get-itemproperty",
+    "powershell -noprofile -command \"get-itemproperty",
+    "powershell -noprofile -command get-item",
+    "powershell -noprofile -command \"get-item",
+    "powershell -noprofile -command get-command",
+    "powershell -noprofile -command \"get-command",
+    "powershell -noprofile -command select-string",
+    "powershell -noprofile -command \"select-string",
+    "powershell -noprofile -command test-path",
+    "powershell -noprofile -command \"test-path",
+    "powershell -noprofile -command get-content",
+    "powershell -noprofile -command \"get-content",
+    "powershell -noprofile -command where-object",
+    "powershell -noprofile -command \"where-object"
+  ],
+  "auto_approve_allowlist": true,
+  "codex_path": "",
+  "codex_cwd": "",
+  "codex_timeout": 300,
+  "allowed_origins": [
+    "http://127.0.0.1:8000",
+    "http://localhost:8000"
+  ],
+  "max_text_bytes": 200000,
+  "command_timeout": 120,
+  "vision": {
+    "provider": "ollama",
+    "gemini_api_key": "",
+    "gemini_model": "gemini-2.5-flash",
+    "ollama_url": "http://127.0.0.1:11434",
+    "ollama_model": "qwen2.5vl:7b",
+    "timeout_seconds": 180,
+    "use_windows_ocr": true
+  }
+}
